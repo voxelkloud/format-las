@@ -37,3 +37,8 @@ export {
 
 export { createLasDecodePlan, decodeLasRecords } from "./decode.js";
 export type { LasDecodeOptions, LasDecodePlan } from "./decode.js";
+
+export { LasDecodePool, decodeWorkersAvailable } from "./decode-pool.js";
+export type { LasDecodeJob, LasDecodePoolOptions } from "./decode-pool.js";
+export { serveLasDecode } from "./decode-worker.js";
+export type { LasDecodeScope, LasRecordSource, LasRecords } from "./decode-worker.js";
